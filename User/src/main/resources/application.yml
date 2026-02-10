@@ -1,0 +1,20 @@
+spring:
+  application:
+      name: user
+
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+
+            scope:
+              - email
+              - profile
+
+      registration:
+        github:
+
+          scope:
+            - read:user
+            - user:email
