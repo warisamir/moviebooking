@@ -7,14 +7,12 @@ spring:
       client:
         registration:
           google:
-
             scope:
               - email
               - profile
 
       registration:
         github:
-
           scope:
             - read:user
             - user:email
