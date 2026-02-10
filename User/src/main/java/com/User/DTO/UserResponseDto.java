@@ -15,4 +15,5 @@ public record UserResponseDto(
         LocalDateTime createdAt,
         LocalDateTime updatedAt
 ) {
+
 }
